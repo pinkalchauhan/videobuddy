@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VideoBuddy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="logo">
+        <h1>📹 VideoBuddy</h1>
+      </div>
+      <div class="status" id="status">
+        <span class="status-dot" id="statusDot"></span>
+        <span id="statusText">Connecting...</span>
+      </div>
+    </header>
+
+    <!-- Video Info Section -->
+    <section class="video-info" id="videoInfo">
+      <div class="video-details">
+        <h3 id="videoTitle">No video detected</h3>
+        <p id="videoMeta">Navigate to a YouTube video to start chatting</p>
+      </div>
+    </section>
+
+    <!-- Chat Container -->
+    <section class="chat-container">
+      <div class="chat-messages" id="chatMessages">
+        <div class="welcome-message">
+          <p>👋 Welcome to VideoBuddy!</p>
+          <p>Ask me anything about the current video.</p>
+        </div>
+      </div>
+      
+      <!-- Chat Input -->
+      <div class="chat-input-container">
+        <div class="input-wrapper">
+          <input 
+            type="text" 
+            id="messageInput" 
+            placeholder="Ask about this video..."
+            maxlength="500"
+          >
+          <button id="sendButton" class="send-button">
+            <span class="send-icon">📤</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Action Buttons -->
+    <section class="actions">
+      <button id="historyButton" class="action-button">
+        📋 History
+      </button>
+      <button id="clearButton" class="action-button">
+        🗑️ Clear
+      </button>
+    </section>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
